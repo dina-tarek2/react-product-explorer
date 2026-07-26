@@ -1,18 +1,151 @@
-# React + Vite
+# 🛍️ React Product Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive product browsing application built with React and Vite. The app fetches product data from the Fake Store API, allowing users to browse, search, filter, and view detailed product information through a clean and intuitive interface.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 https://react-product-explorer-tau.vercel.app/
 
-## React Compiler
+## 📸 Preview
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+_Add screenshots here after deploying the project._
 
-Note: This will impact Vite dev & build performances.
+--- ![ProductsList](src/assets/list.png)
+    ![DetailsPage](src/assets/details.png)
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Browse all available products
+- Search products by title
+- Filter products by category
+- View detailed information for each product
+- Dynamic routing using React Router
+- Responsive design for desktop, tablet, and mobile
+- Product rating with star visualization
+- Loading and error handling
+- Custom React Hooks for data fetching
+- Clean project architecture with separated business logic
+
+---
+
+## 🛠️ Built With
+
+- React 19
+- Vite
+- React Router DOM
+- Tailwind CSS
+- React Icons
+- Fetch API
+- Fake Store API
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+│
+├── api/
+├── components/
+│   ├── Filter.jsx
+│   ├── ProductCard.jsx
+│   └── Search.jsx
+│
+├── hooks/
+│   ├── useProduct.js
+│   └── useProducts.js
+│
+├── pages/
+│   ├── MainPage.jsx
+│   ├── ProductDetailsPage.jsx
+│   ├── ProductListPage.jsx
+│   └── NotFoundPage.jsx
+│
+├── services/
+│   └── productService.js
+│
+├── utils/
+│   └── Rating.js
+|
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## 🧠 Concepts Practiced
+
+- Functional Components
+- React Hooks
+- Custom Hooks
+- API Integration
+- State Management
+- Conditional Rendering
+- Component Reusability
+- Dynamic Routing
+- Responsive UI Design
+- Separation of Concerns
+
+---
+
+## 📦 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/dina-tarek2/react-product-explorer.git
+```
+
+Navigate to the project folder
+
+```bash
+cd react-product-explorer
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+Build the project
+
+```bash
+npm run build
+```
+
+---
+
+## 🌐 API
+
+This project uses the Fake Store API.
+
+https://fakestoreapi.com/products
+
+---
+
+## 📌 Future Improvements
+
+- Debounced Search
+- Product Sorting
+- Skeleton Loading
+- Related Products
+- Shopping Cart
+- Favorites
+- Pagination
+- Dark Mode
+
+---
+
+## 👩‍💻 Author
+
+**Dina Tarek**
+
+- GitHub: https://github.com/dina-tarek2
+- LinkedIn: https://www.linkedin.com/in/dina-tarek-46089b310/
