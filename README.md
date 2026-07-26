@@ -12,6 +12,8 @@ _Add screenshots here after deploying the project._
 
 --- ![ProductsList](src/assets/list.png)
     ![DetailsPage](src/assets/details.png)
+    ![Mobile](src/assets/listOnMobile.png)
+    ![Mobile](src/assets/detailsMobile.png)
 
 ## ✨ Features
 
